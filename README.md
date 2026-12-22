@@ -22,6 +22,10 @@
 
 ## Interface Preview
 
+<p align="center">
+  <img src="assets/maya-to-blender-ui-banner.png" alt="Maya to Blender v1.0.0 — Live Two-Way UI Bridge" width="100%">
+</p>
+
 <table>
   <tr>
     <td align="center" width="50%">
