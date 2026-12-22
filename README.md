@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/Maya-2022%E2%80%932027-40b6e0?style=for-the-badge" alt="Maya 2022-2027">
 </p>
 
-> **Showcase Repository:** This repository hosts documentation previews, screenshots, release notes, and issue tracking for **Maya to Blender**. The installable **Blender Extension**, **Maya Module**, **PDF User Manual**, **Workflow Cheat Sheet**, **Slide Deck**, and **5-Page Comic** are available exclusively on **[Gumroad ($5)](https://pkrisppy.gumroad.com/l/laapgu)**.
+> **Showcase Repository:** This repository hosts documentation previews, screenshots, release notes, and issue tracking for **Maya to Blender**. The installable **Blender Extension**, **Maya Module**, **PDF User Manual**, **Workflow Cheat Sheet**, and **Slide Deck** are available exclusively on **[Gumroad ($5)](https://pkrisppy.gumroad.com/l/laapgu)**.
 
 ---
 
@@ -80,7 +80,6 @@
 - `Maya_to_Blender_v1.0.0_User_Manual.pdf` — Branded PDF User Manual
 - `Maya_to_Blender_Workflow_Cheat_Sheet.png` — 1-Page Quick-Start Cheat Sheet
 - `Maya_to_Blender_Overview_Slides.pdf` — Illustrated Overview Slide Deck
-- `Maya_to_Blender_Comic_Syncing_Maya_and_Blender_Without_Losing_the_Look.pdf` — 5-Page Launch Comic
 
 ---
 

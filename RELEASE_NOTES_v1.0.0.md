@@ -2,7 +2,7 @@
 
 **Two-way live bridge between Autodesk Maya (2022–2027) and Blender (4.2 LTS – 5.3+) over Alembic & USD.**
 
-- **Download:** Available on **[Gumroad ($5)](https://pkrisppy.gumroad.com/l/laapgu)** (includes Blender Extension `.zip`, Maya Module `.zip`, PDF User Manual, Workflow Cheat Sheet, Overview Slide Deck, and 5-Page Comic).
+- **Download:** Available on **[Gumroad ($5)](https://pkrisppy.gumroad.com/l/laapgu)** (includes Blender Extension `.zip`, Maya Module `.zip`, PDF User Manual, Workflow Cheat Sheet, and Overview Slide Deck).
 - *Showcase release note only — no binary `.zip` assets are attached on GitHub.*
 
 ### Highlights
